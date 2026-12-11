@@ -2,5 +2,5 @@ dist
 node_modules
 coverage
 package-lock.json
-CLAUDE.md
+AGENTS.md
 src/ui/vendor
